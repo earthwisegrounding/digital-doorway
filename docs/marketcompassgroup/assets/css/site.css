@@ -613,6 +613,16 @@ main:focus { outline: none; }
 }
 .footer-coords { font-variant-numeric: tabular-nums; letter-spacing: .02em; }
 
+/* Agency credit: a light band so the logo's blues read true */
+.credit { background: var(--paper); color: var(--ink); }
+.credit-link {
+  display: flex; align-items: center; justify-content: center; gap: 14px;
+  width: fit-content; margin-inline: auto; padding: 16px var(--gutter);
+  font-size: 0.9375rem; font-weight: 600; text-decoration: none; color: var(--ink);
+}
+.credit-link img { width: auto; height: 46px; flex: none; }
+.credit-link:hover span { text-decoration: underline; text-decoration-color: var(--magenta); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+
 /* ==========================================================================
    Inner pages
    ========================================================================== */
