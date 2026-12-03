@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 64">
+  <rect width="48" height="64" rx="6" fill="#0a5c36"/>
+  <rect x="3.5" y="3.5" width="41" height="57" rx="3.5" fill="none" stroke="#fff" stroke-width="3"/>
+  <text x="24" y="44" text-anchor="middle" font-family="Overpass, Arial, sans-serif" font-weight="800" font-size="24" fill="#fff">24</text>
+</svg>
