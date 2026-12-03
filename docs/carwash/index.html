@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Eric Bryce's Mobile Car Wash — We Come to You</title>
+  <meta name="description" content="Eric Bryce's Mobile Car Wash brings a professional hand wash and detail to your driveway, office or curb. Book online in under a minute." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ========== NAV ========== -->
+  <header class="nav" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="logo" aria-label="Eric Bryce's Mobile Car Wash home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="currentColor"/><path d="M20 8c-5 7-8 11.5-8 15a8 8 0 0 0 16 0c0-3.5-3-8-8-15Z" fill="#fff"/></svg>
+        </span>
+        <span class="logo-text">Eric Bryce's<small>Mobile Car Wash</small></span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#how">How it works</a>
+        <a href="#packages">Packages</a>
+        <a href="#why">Why us</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#book" class="btn btn-primary btn-sm">Book now</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+      <div class="bubbles" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Mobile hand wash &amp; detailing</p>
+          <h1>A spotless car.<br /><span class="accent">Without leaving home.</span></h1>
+          <p class="lead">Eric Bryce's Mobile Car Wash pulls up to your driveway, office or curb with our own water, power and pro-grade products. You keep your day — we bring back the shine.</p>
+          <div class="hero-ctas">
+            <a href="#book" class="btn btn-primary">Book your wash</a>
+            <a href="#packages" class="btn btn-ghost">See packages &amp; prices</a>
+          </div>
+          <ul class="hero-points">
+            <li>Self-contained rig — no hose needed</li>
+            <li>Fully insured</li>
+            <li>Satisfaction guaranteed</li>
+          </ul>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 520 360" class="van">
+            <defs>
+              <linearGradient id="body" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0" stop-color="#ffffff"/>
+                <stop offset="1" stop-color="#dfeaf5"/>
+              </linearGradient>
+              <linearGradient id="glass" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#7fd6f0"/>
+                <stop offset="1" stop-color="#2a7fb8"/>
+              </linearGradient>
+            </defs>
+            <ellipse cx="260" cy="318" rx="220" ry="16" fill="#000" opacity=".18"/>
+            <!-- van body -->
+            <path d="M40 270V150c0-22 14-40 36-40h230c18 0 30 6 42 20l54 62c12 4 78 14 78 40v38c0 10-8 18-18 18H58c-10 0-18-8-18-18Z" fill="url(#body)"/>
+            <!-- windows -->
+            <path d="M330 128h-8v66h108l-50-56c-8-8-14-10-26-10Z" fill="url(#glass)"/>
+            <rect x="70" y="128" width="236" height="66" rx="10" fill="#0b2a4a"/>
+            <!-- logo panel -->
+            <g transform="translate(92 138)">
+              <circle cx="22" cy="22" r="22" fill="#18b6e0"/>
+              <path d="M22 9c-5 7-8.5 11.5-8.5 15a8.5 8.5 0 0 0 17 0c0-3.5-3.5-8-8.5-15Z" fill="#fff"/>
+              <text x="56" y="20" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="20" fill="#fff">ERIC BRYCE'S</text>
+              <text x="56" y="40" font-family="Inter, sans-serif" font-weight="600" font-size="12.5" letter-spacing="2" fill="#7fd6f0">MOBILE CAR WASH</text>
+            </g>
+            <!-- stripe -->
+            <path d="M40 222h440v14H40z" fill="#18b6e0"/>
+            <path d="M40 236h440v6H40z" fill="#0b2a4a"/>
+            <!-- door line / handle -->
+            <path d="M318 128v142" stroke="#b9c9d9" stroke-width="2"/>
+            <rect x="330" y="206" width="22" height="6" rx="3" fill="#9fb3c6"/>
+            <!-- lights -->
+            <rect x="474" y="200" width="14" height="18" rx="4" fill="#ffd166"/>
+            <rect x="40" y="196" width="8" height="22" rx="3" fill="#ff6b6b"/>
+            <!-- wheels -->
+            <g fill="#0b2a4a"><circle cx="130" cy="282" r="36"/><circle cx="398" cy="282" r="36"/></g>
+            <g fill="#c8d6e3"><circle cx="130" cy="282" r="16"/><circle cx="398" cy="282" r="16"/></g>
+            <!-- sparkles -->
+            <g fill="#fff" class="sparkle">
+              <path d="M455 92l6 16 16 6-16 6-6 16-6-16-16-6 16-6z"/>
+              <path d="M62 70l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/>
+              <path d="M250 50l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c240 50 480 50 720 20S1200 0 1440 40v50H0z" fill="currentColor"/></svg>
+    </section>
+
+    <!-- ========== STATS ========== -->
+    <section class="stats">
+      <div class="container stats-grid">
+        <div><strong>0</strong><span>trips to the car wash</span></div>
+        <div><strong>45–180</strong><span>minutes, start to shine</span></div>
+        <div><strong>100%</strong><span>hand wash — no brushes</span></div>
+        <div><strong>7 days</strong><span>booking online, 24/7</span></div>
+      </div>
+    </section>
+
+    <!-- ========== HOW IT WORKS ========== -->
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2>Three steps to a clean car</h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <h3>Book online</h3>
+            <p>Choose your package, pick a time that works, and tell us where the car will be parked.</p>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <h3>We pull up</h3>
+            <p>Our fully equipped rig arrives on time with its own water and power. You don't need to be there.</p>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <h3>Drive away gleaming</h3>
+            <p>We text you when it's done. Pay on completion — card, cash or digital wallet.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== PACKAGES ========== -->
+    <section class="section section-tint" id="packages">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Packages</p>
+          <h2>Simple, upfront pricing</h2>
+          <p class="sub">Prices shown for cars &amp; sedans. SUVs add $15, trucks &amp; vans add $25.</p>
+        </div>
+        <div class="packages" id="package-cards"><!-- rendered by script.js --></div>
+
+        <div class="addons-box">
+          <h3>Add-ons</h3>
+          <ul class="addons-list" id="addon-list"><!-- rendered by script.js --></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== WHY US ========== -->
+    <section class="section" id="why">
+      <div class="container why">
+        <div class="why-copy">
+          <p class="eyebrow">Why Eric Bryce's</p>
+          <h2>The car wash that fits around your life</h2>
+          <p class="sub">No lines, no swirl-marking brushes, no wasted Saturday. Just a careful, hand-done clean wherever your car happens to be.</p>
+        </div>
+        <div class="features">
+          <div class="feature">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <h3>Paint-safe methods</h3>
+            <p>Two-bucket hand wash, pH-neutral soap and plush microfiber — gentle on clear coat.</p>
+          </div>
+          <div class="feature">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 22c4.4 0 7-3 7-7 0-4-7-13-7-13S5 11 5 15c0 4 2.6 7 7 7Z"/></svg></div>
+            <h3>Eco-conscious</h3>
+            <p>Low-water techniques and biodegradable products. Runoff is minimized and contained.</p>
+          </div>
+          <div class="feature">
+            <div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <h3>On your schedule</h3>
+            <p>Morning, lunch break or end of day — at home, at work, or wherever you're parked.</p>
+          </div>
+          <div class="feature">
+            <div class="icon"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div>
+            <h3>Happiness guarantee</h3>
+            <p>Missed a spot? Tell us within 24 hours and we'll come back and make it right, free.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== BOOKING ========== -->
+    <section class="section booking-section" id="book">
+      <div class="container">
+        <div class="section-head light">
+          <p class="eyebrow">Online booking</p>
+          <h2>Book your wash in under a minute</h2>
+          <p class="sub">No payment needed now — you pay when the job's done.</p>
+        </div>
+
+        <div class="booking">
+          <form id="booking-form" class="booking-form" novalidate>
+            <ol class="progress" aria-label="Booking steps">
+              <li class="active" data-step-label="0">Vehicle</li>
+              <li data-step-label="1">Package</li>
+              <li data-step-label="2">Date &amp; time</li>
+              <li data-step-label="3">Your details</li>
+            </ol>
+
+            <!-- Step 1: vehicle -->
+            <fieldset class="step active" data-step="0">
+              <legend>What are we washing?</legend>
+              <div class="choice-grid three" id="vehicle-options"><!-- rendered --></div>
+              <p class="error" data-error="vehicle"></p>
+            </fieldset>
+
+            <!-- Step 2: package -->
+            <fieldset class="step" data-step="1">
+              <legend>Choose a package</legend>
+              <div class="choice-grid" id="package-options"><!-- rendered --></div>
+              <p class="error" data-error="package"></p>
+              <h4 class="mini-head">Add-ons <span>(optional)</span></h4>
+              <div class="addon-grid" id="addon-options"><!-- rendered --></div>
+            </fieldset>
+
+            <!-- Step 3: date/time -->
+            <fieldset class="step" data-step="2">
+              <legend>Pick a day and time</legend>
+              <div class="dates" id="date-options" role="radiogroup" aria-label="Date"><!-- rendered --></div>
+              <div class="times" id="time-options" role="radiogroup" aria-label="Time"><!-- rendered --></div>
+              <p class="error" data-error="slot"></p>
+            </fieldset>
+
+            <!-- Step 4: details -->
+            <fieldset class="step" data-step="3">
+              <legend>Where &amp; who</legend>
+              <div class="fields">
+                <label class="field full">
+                  <span>Service address</span>
+                  <input type="text" name="address" autocomplete="street-address" placeholder="Street address" required />
+                </label>
+                <label class="field">
+                  <span>City</span>
+                  <input type="text" name="city" autocomplete="address-level2" required />
+                </label>
+                <label class="field">
+                  <span>ZIP / Postal code</span>
+                  <input type="text" name="zip" autocomplete="postal-code" required />
+                </label>
+                <label class="field">
+                  <span>Full name</span>
+                  <input type="text" name="name" autocomplete="name" required />
+                </label>
+                <label class="field">
+                  <span>Phone</span>
+                  <input type="tel" name="phone" autocomplete="tel" required />
+                </label>
+                <label class="field full">
+                  <span>Email</span>
+                  <input type="email" name="email" autocomplete="email" required />
+                </label>
+                <label class="field full">
+                  <span>Vehicle make, model &amp; color <em>(optional)</em></span>
+                  <input type="text" name="vehicleDesc" placeholder="e.g. Silver Honda CR-V" />
+                </label>
+                <label class="field full">
+                  <span>Notes for Eric <em>(optional)</em></span>
+                  <textarea name="notes" rows="3" placeholder="Gate code, parking spot, problem areas…"></textarea>
+                </label>
+              </div>
+              <p class="error" data-error="details"></p>
+            </fieldset>
+
+            <div class="form-nav">
+              <button type="button" class="btn btn-ghost-dark" id="prev-btn" hidden>Back</button>
+              <button type="button" class="btn btn-primary" id="next-btn">Continue</button>
+              <button type="submit" class="btn btn-primary" id="submit-btn" hidden>Confirm booking</button>
+            </div>
+          </form>
+
+          <aside class="summary" aria-live="polite">
+            <h3>Your booking</h3>
+            <dl id="summary-list">
+              <div><dt>Vehicle</dt><dd data-sum="vehicle">—</dd></div>
+              <div><dt>Package</dt><dd data-sum="package">—</dd></div>
+              <div><dt>Add-ons</dt><dd data-sum="addons">None</dd></div>
+              <div><dt>When</dt><dd data-sum="when">—</dd></div>
+            </dl>
+            <div class="total"><span>Estimated total</span><strong id="sum-total">$0</strong></div>
+            <p class="fine">Pay after the job is done. Free cancellation up to 12 hours before.</p>
+          </aside>
+
+          <div class="confirmation" id="confirmation" hidden>
+            <div class="check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div>
+            <h3>You're booked!</h3>
+            <p id="confirm-text"></p>
+            <p class="ref">Booking reference <strong id="confirm-ref"></strong></p>
+            <button type="button" class="btn btn-ghost-dark" id="new-booking">Book another car</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="section" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2>Good questions</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Do I need to provide water or electricity?</summary>
+            <p>Nope. Our rig carries its own fresh-water tank and power. All we need is safe access to the car.</p>
+          </details>
+          <details>
+            <summary>Do I need to be home?</summary>
+            <p>No. As long as the car is unlocked (or you leave keys somewhere safe for interior services) we'll take care of it and text you when we're finished.</p>
+          </details>
+          <details>
+            <summary>Can you wash my car at work?</summary>
+            <p>Absolutely — office parking lots are one of our most popular spots. Just check that your building allows it.</p>
+          </details>
+          <details>
+            <summary>What if it rains?</summary>
+            <p>We'll keep an eye on the forecast and reach out to reschedule at no charge if the weather turns.</p>
+          </details>
+          <details>
+            <summary>How do I pay?</summary>
+            <p>Payment is collected once the job is done. We accept all major cards, cash and digital wallets.</p>
+          </details>
+          <details>
+            <summary>Do you wash fleets or multiple cars?</summary>
+            <p>Yes! Book one car online and mention the others in the notes, or contact us for fleet pricing.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CTA ========== -->
+    <section class="cta-band">
+      <div class="container cta-inner">
+        <h2>Your car's next wash is one click away.</h2>
+        <a href="#book" class="btn btn-light">Book now</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#top" class="logo logo-light">
+          <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="currentColor"/><path d="M20 8c-5 7-8 11.5-8 15a8 8 0 0 0 16 0c0-3.5-3-8-8-15Z" fill="#fff"/></svg></span>
+          <span class="logo-text">Eric Bryce's<small>Mobile Car Wash</small></span>
+        </a>
+        <p class="footer-tag">We come to you.</p>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <p>Mon – Sat: 8am – 6pm<br />Sunday: Closed</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <!-- TODO: replace with real phone / email -->
+        <p><a href="tel:+15555550123">(555) 555-0123</a><br /><a href="mailto:hello@ericbrycewash.com">hello@ericbrycewash.com</a></p>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year"></span> Eric Bryce's Mobile Car Wash. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
